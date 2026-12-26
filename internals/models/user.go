@@ -1,4 +1,4 @@
-package user
+package models
 
 type User struct {
 	id int  `json:id`
